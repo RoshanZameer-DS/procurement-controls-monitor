@@ -2,6 +2,8 @@
 
 A continuous-controls-monitoring style review queue for public procurement, built on open Greek data. Four tests look for patterns an auditor would want to check, and every lead is priced so a reviewer can see which ones are worth a day of their time.
 
+**Live app: https://procurement-controls-monitor.streamlit.app/**
+
 **Every lead is a question for a human, not an accusation.** The data has no fraud labels, buyers and suppliers are shown as salted hash labels, and no tax ID appears in any output.
 
 ## What it does
