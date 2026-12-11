@@ -1,0 +1,33 @@
+{
+  "snapshot": "Diavgis snapshot of 2026-10-07 (acts issued 2026-03-01 to 2026-10-07)",
+  "kimdis_awards_used": 163474,
+  "buyers_in_range": {
+    "30000": 271,
+    "60000": 12
+  },
+  "buyers_flagged_q05": {
+    "30000": 2,
+    "60000": 1
+  },
+  "split_clusters_tight": 1722,
+  "split_clusters_loose": 4532,
+  "overpaid_chains": 632,
+  "double_payment_chains": 248,
+  "overpay_implausible_excluded": 11,
+  "duplicate_payment_groups": 1796,
+  "queue_leads": 4153,
+  "leads_by_type": {
+    "duplicate": 1796,
+    "split": 1722,
+    "overpay": 632,
+    "bunching": 3
+  },
+  "exposure_by_type_eur": {
+    "bunching": 3000000,
+    "duplicate": 34532303,
+    "overpay": 14045692,
+    "split": 74341001
+  },
+  "leads_positive_ev_default": 2764,
+  "runtime_s": 82.1
+}
