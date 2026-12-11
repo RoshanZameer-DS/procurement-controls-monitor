@@ -65,3 +65,5 @@ results/          anonymised outputs the app reads
 ## Data and attribution
 
 Diavgis, Greek public procurement dataset (cross-linked Diavgeia, KIMDIS and EU TED), https://diavgis.gr, licensed CC-BY 4.0. Diavgis is an independent project and is not endorsed by the Greek State. This project is not affiliated with it.
+
+The code in this repository is released under the MIT License (see `LICENSE`). The source data keeps its own CC-BY 4.0 licence.
